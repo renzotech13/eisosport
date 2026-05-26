@@ -1763,7 +1763,7 @@ src="https://www.facebook.com/tr?id=1028470776419832&ev=PageView&noscript=1"
       justify-content: flex-start;
       align-items: center;
       min-height: 100vh;
-      padding: 120px 18px 30px;
+      padding: 40px 18px 30px;
     }
     .hero-title {
       font-size: clamp(1.7rem, 5vw, 2rem);
